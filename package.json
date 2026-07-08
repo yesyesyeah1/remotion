@@ -1,0 +1,24 @@
+{
+  "name": "tesla-metrics-video",
+  "version": "1.0.0",
+  "description": "A Remotion video combining Tesla metrics with procedural imagery, flash transitions, and a dither-dissolve effect.",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render TeslaMetrics out/tesla.mp4",
+    "still": "remotion still TeslaMetrics out/still.png",
+    "upgrade": "remotion upgrade",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.400",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.400"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.5.4"
+  }
+}
